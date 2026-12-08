@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offline Notes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div>
+      <h1>Offline Notes</h1>
+      <p class="sub">Edit anywhere — sync sorts it out. Device <code id="device"></code></p>
+    </div>
+    <div class="net">
+      <label><input type="checkbox" id="online" checked> online</label>
+      <button id="sync-btn">Sync now</button>
+    </div>
+  </header>
+  <p id="status" class="status">…</p>
+
+  <section class="layout">
+    <div class="list-pane">
+      <button id="new-btn" class="primary">+ New note</button>
+      <ul id="note-list"></ul>
+    </div>
+    <div class="editor-pane">
+      <input id="title" placeholder="Title" maxlength="200">
+      <textarea id="body" placeholder="Write… (saved locally first, synced when online)"></textarea>
+      <div class="row">
+        <button id="save-btn" class="primary">Save</button>
+        <button id="delete-btn" class="danger">Delete</button>
+      </div>
+      <p class="hint">Try it: turn off “online”, edit a note, turn it back on and press Sync.
+      Open this page in a second browser — both devices converge, and simultaneous
+      edits preserve both versions instead of overwriting.</p>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
